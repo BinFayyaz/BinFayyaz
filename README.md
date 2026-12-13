@@ -100,18 +100,18 @@ A multifunctional WhatsApp bot built using Node.js featuring AI integrations, ga
 # 📊 GitHub Stats
 
 <p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BinFayyaz&theme=tokyonight" />
+  <br>
   <img src="https://github-readme-stats.vercel.app/api?username=BinFayyaz&show_icons=true&theme=tokyonight" />
   <br>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BinFayyaz&layout=compact&theme=tokyonight" />
-  <br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BinFayyaz&theme=tokyonight" />
 </p>
 
 ---
 
 # 🏆 GitHub Trophies
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=BinFayyaz&theme=tokyonight&margin-w=15&margin-h=15" />
 </p>
 
@@ -121,8 +121,7 @@ A multifunctional WhatsApp bot built using Node.js featuring AI integrations, ga
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=BinFayyaz&theme=tokyo-night" />
-</p>
-
+</p> -->
 ---
 
 # 📫 Connect With Me
