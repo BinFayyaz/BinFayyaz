@@ -1,0 +1,295 @@
+<svg fill="none" viewBox="0 0 300 340" width="300" height="340" xmlns="http://www.w3.org/2000/svg">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="wrapper">
+      <style>
+        @keyframes float {
+          0%, 100% { transform: translateY(-5px); }
+          50% { transform: translateY(5px); }
+        }
+
+        @keyframes borderGlow {
+          0%, 100% {
+            border-color: #36BCF7;
+            box-shadow:
+              0 0 16px rgba(54, 188, 247, 0.32),
+              0 0 32px rgba(54, 188, 247, 0.14),
+              inset 0 0 14px rgba(54, 188, 247, 0.08);
+          }
+          50% {
+            border-color: #bb9af7;
+            box-shadow:
+              0 0 22px rgba(187, 154, 247, 0.5),
+              0 0 40px rgba(187, 154, 247, 0.22),
+              inset 0 0 18px rgba(187, 154, 247, 0.12);
+          }
+        }
+
+        @keyframes reveal1 {
+          0%, 5% { width: 0; }
+          25%, 88% { width: 100%; }
+          100% { width: 0; }
+        }
+
+        @keyframes reveal2 {
+          0%, 22% { width: 0; }
+          42%, 88% { width: 100%; }
+          100% { width: 0; }
+        }
+
+        @keyframes reveal3 {
+          0%, 38% { width: 0; }
+          58%, 88% { width: 100%; }
+          100% { width: 0; }
+        }
+
+        @keyframes reveal4 {
+          0%, 54% { width: 0; }
+          74%, 88% { width: 100%; }
+          100% { width: 0; }
+        }
+
+        @keyframes blink {
+          50% { opacity: 0; }
+        }
+
+        @keyframes barBounce {
+          0%, 100% { transform: scaleY(0.35); opacity: 0.65; }
+          50% { transform: scaleY(1); opacity: 1; }
+        }
+
+        @keyframes chipFloat {
+          0%, 100% { transform: translateY(0px); }
+          50% { transform: translateY(-3px); }
+        }
+
+        @keyframes dotPulse {
+          0%, 100% { opacity: 1; box-shadow: 0 0 6px #9ece6a; }
+          50% { opacity: 0.45; box-shadow: 0 0 12px #9ece6a; }
+        }
+
+        .wrapper {
+          width: 100%;
+          height: 340px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+        }
+
+        .card {
+          width: 250px;
+          height: 270px;
+          background: linear-gradient(135deg, #1a1b27 0%, #16161e 100%);
+          border: 1.5px solid #36BCF7;
+          border-radius: 16px;
+          padding: 16px;
+          box-sizing: border-box;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+          animation:
+            float 4.5s ease-in-out infinite,
+            borderGlow 5s ease-in-out infinite;
+          animation-delay: -2.2s, -1.8s;
+        }
+
+        .top-row {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+        }
+
+        .live {
+          display: inline-flex;
+          align-items: center;
+          gap: 6px;
+          font-size: 10px;
+          font-weight: 700;
+          letter-spacing: 0.8px;
+          color: #9ece6a;
+          background: rgba(158, 206, 106, 0.1);
+          border: 1px solid rgba(158, 206, 106, 0.35);
+          padding: 3px 8px;
+          border-radius: 999px;
+        }
+
+        .live-dot {
+          width: 6px;
+          height: 6px;
+          border-radius: 50%;
+          background: #9ece6a;
+          animation: dotPulse 1.8s ease-in-out infinite;
+        }
+
+        .chips {
+          display: flex;
+          gap: 5px;
+        }
+
+        .chip {
+          font-family: "Fira Code", "Courier New", monospace;
+          font-size: 10px;
+          font-weight: 700;
+          color: #7dcfff;
+          background: rgba(54, 188, 247, 0.1);
+          border: 1px solid rgba(54, 188, 247, 0.35);
+          padding: 2px 6px;
+          border-radius: 6px;
+          animation: chipFloat 3s ease-in-out infinite;
+        }
+
+        .terminal {
+          background: #11121d;
+          border: 1px solid rgba(122, 162, 247, 0.25);
+          border-radius: 10px;
+          padding: 10px 12px;
+          box-shadow: inset 0 0 14px rgba(0, 0, 0, 0.45);
+        }
+
+        .term-bar {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          margin-bottom: 10px;
+          padding-bottom: 7px;
+          border-bottom: 1px solid rgba(169, 177, 214, 0.12);
+        }
+
+        .dots {
+          display: flex;
+          gap: 5px;
+        }
+
+        .d {
+          width: 8px;
+          height: 8px;
+          border-radius: 50%;
+        }
+
+        .term-title {
+          font-family: "Fira Code", "Courier New", monospace;
+          font-size: 10px;
+          color: #565f89;
+        }
+
+        .code {
+          display: flex;
+          flex-direction: column;
+          gap: 6px;
+          font-family: "Fira Code", "Courier New", monospace;
+          font-size: 11px;
+          line-height: 1.35;
+        }
+
+        .line {
+          overflow: hidden;
+          white-space: nowrap;
+        }
+
+        .l1 { animation: reveal1 6.5s steps(24, end) infinite; }
+        .l2 { animation: reveal2 6.5s steps(24, end) infinite; }
+        .l3 { animation: reveal3 6.5s steps(24, end) infinite; }
+        .l4 { animation: reveal4 6.5s steps(24, end) infinite; }
+
+        .kw { color: #bb9af7; }
+        .fn { color: #7dcfff; }
+        .str { color: #9ece6a; }
+        .txt { color: #c0caf5; }
+
+        .cursor-row {
+          display: flex;
+          align-items: center;
+          gap: 4px;
+          font-family: "Fira Code", "Courier New", monospace;
+          font-size: 11px;
+          color: #36BCF7;
+          margin-top: 2px;
+        }
+
+        .cursor {
+          display: inline-block;
+          width: 6px;
+          height: 12px;
+          background: #36BCF7;
+          box-shadow: 0 0 6px #36BCF7;
+          animation: blink 0.8s step-end infinite;
+        }
+
+        .bottom-row {
+          display: flex;
+          align-items: flex-end;
+          justify-content: space-between;
+          padding: 4px 2px 0 2px;
+        }
+
+        .eq {
+          display: flex;
+          align-items: flex-end;
+          gap: 4px;
+          height: 22px;
+        }
+
+        .bar {
+          width: 4px;
+          height: 20px;
+          border-radius: 2px;
+          transform-origin: bottom;
+          background: linear-gradient(180deg, #bb9af7, #36BCF7);
+          box-shadow: 0 0 6px rgba(54, 188, 247, 0.4);
+          animation: barBounce 1.4s ease-in-out infinite;
+        }
+
+        .caption {
+          font-family: "Fira Code", "Courier New", monospace;
+          font-size: 10.5px;
+          font-weight: 600;
+          color: #a9b1d6;
+        }
+      </style>
+      <div class="card">
+        <div class="top-row">
+          <span class="live"><span class="live-dot"></span>CODING</span>
+          <div class="chips">
+            <span class="chip" style="animation-delay: 0s;">&lt;/&gt;</span>
+            <span class="chip" style="animation-delay: -0.9s; color: #bb9af7; border-color: rgba(187,154,247,0.4);">AI</span>
+          </div>
+        </div>
+
+        <div class="terminal">
+          <div class="term-bar">
+            <div class="dots">
+              <span class="d" style="background:#f7768e;"></span>
+              <span class="d" style="background:#e0af68;"></span>
+              <span class="d" style="background:#9ece6a;"></span>
+            </div>
+            <span class="term-title">~/fahham/dev.js</span>
+          </div>
+          <div class="code">
+            <div class="line l1"><span class="kw">const</span> <span class="txt">dev</span> = <span class="fn">"Fahham"</span>;</div>
+            <div class="line l2"><span class="kw">await</span> <span class="fn">build</span>(<span class="str">"Web + AI"</span>);</div>
+            <div class="line l3"><span class="fn">launchBot</span>(<span class="str">"Node.js"</span>);</div>
+            <div class="line l4"><span class="txt">status:</span> <span class="str">"ONLINE 🚀"</span></div>
+          </div>
+          <div class="cursor-row">
+            <span>&gt;</span><span class="cursor"></span>
+          </div>
+        </div>
+
+        <div class="bottom-row">
+          <div class="eq">
+            <span class="bar" style="animation-delay: 0s;"></span>
+            <span class="bar" style="animation-delay: -0.2s;"></span>
+            <span class="bar" style="animation-delay: -0.5s;"></span>
+            <span class="bar" style="animation-delay: -0.1s;"></span>
+            <span class="bar" style="animation-delay: -0.7s;"></span>
+            <span class="bar" style="animation-delay: -0.35s;"></span>
+          </div>
+          <span class="caption">⚡ Always Building</span>
+        </div>
+      </div>
+    </div>
+  </foreignObject>
+</svg>
