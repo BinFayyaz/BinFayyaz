@@ -1,49 +1,67 @@
-<svg fill="none" viewBox="0 0 800 180" width="800" height="180" xmlns="http://www.w3.org/2000/svg">
+<svg fill="none" viewBox="0 0 800 200" width="800" height="200" xmlns="http://w3.org">
   <foreignObject width="100%" height="100%">
-    <div xmlns="http://www.w3.org/1999/xhtml">
+    <div xmlns="http://w3.org">
       <style>
-        @keyframes pulseGlow {
-          0%, 100% { box-shadow: 0 0 15px rgba(56, 189, 248, 0.3); }
-          50% { box-shadow: 0 0 30px rgba(168, 85, 247, 0.6); }
+        @keyframes typing {
+          from { width: 0; }
+          to { width: 100%; }
         }
-        @keyframes float {
-          0%, 100% { transform: translateY(0px); }
-          50% { transform: translateY(-6px); }
+        @keyframes blink {
+          50% { border-color: transparent; }
         }
-        .card {
-          box-sizing: border-box;
+        @keyframes scanline {
+          0% { transform: translateX(-100%); }
+          100% { transform: translateX(100%); }
+        }
+        .box {
+          position: relative;
           width: 760px;
-          height: 140px;
+          height: 160px;
           margin: 20px auto;
-          padding: 24px;
-          border-radius: 16px;
-          background: #0d1117;
-          border: 1px solid #30363d;
-          color: #f0f6fc;
-          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+          background: #090d16;
+          border: 1px solid #1f2937;
+          border-radius: 12px;
+          overflow: hidden;
           display: flex;
           flex-direction: column;
           justify-content: center;
-          animation: pulseGlow 4s infinite ease-in-out;
+          padding: 0 40px;
+          box-sizing: border-box;
+          font-family: "Courier New", Courier, monospace;
         }
-        h1 {
-          margin: 0 0 8px 0;
+        .scan {
+          position: absolute;
+          top: 0; left: 0; right: 0;
+          height: 2px;
+          background: linear-gradient(90deg, transparent, #00f5d4, #f72585, transparent);
+          animation: scanline 3s linear infinite;
+        }
+        .typewriter {
+          display: inline-block;
+          overflow: hidden;
+          white-space: nowrap;
+          border-right: 3px solid #00f5d4;
+          color: #f8fafc;
           font-size: 28px;
-          background: linear-gradient(90deg, #38bdf8, #a855f7);
-          -webkit-background-clip: text;
-          -webkit-text-fill-color: transparent;
-          animation: float 3s infinite ease-in-out;
+          font-weight: bold;
+          width: 0;
+          animation: 
+            typing 2.5s steps(24, end) forwards,
+            blink 0.75s step-end infinite;
         }
-        p {
-          margin: 0;
-          font-size: 16px;
-          color: #8b949e;
+        .sub {
+          margin-top: 12px;
+          color: #00f5d4;
+          font-size: 15px;
+          letter-spacing: 1px;
         }
       </style>
-      <div class="card">
-        <h1>Hi, I'm [Your Name]</h1>
-        <p>Full-Stack Developer • Open Source Contributor</p>
+      <div class="box">
+        <div class="scan"></div>
+        <div><span class="typewriter">root@github:~$ ./welcome.sh</span></div>
+        <div class="sub">Building scalable apps &amp; open-source tools</div>
       </div>
     </div>
   </foreignObject>
 </svg>
+
