@@ -1,0 +1,58 @@
+<svg fill="none" viewBox="0 0 800 104" width="800" height="104" xmlns="http://www.w3.org/2000/svg">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="wrapper">
+      <style>
+        @keyframes float {
+          0%, 100% { transform: translateY(-3px); }
+          50% { transform: translateY(3px); }
+        }
+
+        @keyframes borderGlow {
+          0%, 100% {
+            border-color: #36BCF7;
+            box-shadow: 0 0 14px rgba(54, 188, 247, 0.28), inset 0 0 10px rgba(54, 188, 247, 0.08);
+          }
+          50% {
+            border-color: #bb9af7;
+            box-shadow: 0 0 20px rgba(187, 154, 247, 0.44), inset 0 0 14px rgba(187, 154, 247, 0.12);
+          }
+        }
+
+        .wrapper {
+          width: 100%;
+          height: 104px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin: 0;
+          padding: 0;
+        }
+
+        .pill {
+          width: 720px;
+          height: 54px;
+          background: linear-gradient(135deg, #1a1b27 0%, #16161e 100%);
+          border: 1.5px solid #36BCF7;
+          border-radius: 14px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+          animation: float 4.5s ease-in-out infinite, borderGlow 5s ease-in-out infinite;
+          animation-delay: -0.7s, -2.5s;
+        }
+
+        p {
+          margin: 0;
+          font-size: 13.5px;
+          font-weight: 600;
+          color: #c0caf5;
+          text-shadow: 0 0 8px rgba(187, 154, 247, 0.3);
+        }
+      </style>
+      <div class="pill">
+        <p>⭐ Thanks for visiting my profile! If you like my projects, consider giving them a star.</p>
+      </div>
+    </div>
+  </foreignObject>
+</svg>
