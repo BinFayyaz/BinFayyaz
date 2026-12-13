@@ -1,67 +1,71 @@
-<svg fill="none" viewBox="0 0 800 200" width="800" height="200" xmlns="http://w3.org">
+<svg fill="none" viewBox="0 0 800 210" width="800" height="210" xmlns="http://w3.org">
   <foreignObject width="100%" height="100%">
     <div xmlns="http://w3.org">
       <style>
+        @keyframes borderGlow {
+          0%, 100% { border-color: #36BCF7; box-shadow: 0 0 18px rgba(54, 188, 247, 0.25); }
+          50% { border-color: #bb9af7; box-shadow: 0 0 28px rgba(187, 154, 247, 0.45); }
+        }
         @keyframes typing {
-          from { width: 0; }
-          to { width: 100%; }
+          0% { width: 0; }
+          45%, 85% { width: 100%; }
+          100% { width: 0; }
         }
         @keyframes blink {
           50% { border-color: transparent; }
         }
-        @keyframes scanline {
-          0% { transform: translateX(-100%); }
-          100% { transform: translateX(100%); }
-        }
-        .box {
-          position: relative;
+        .card {
           width: 760px;
-          height: 160px;
+          height: 170px;
           margin: 20px auto;
-          background: #090d16;
-          border: 1px solid #1f2937;
-          border-radius: 12px;
-          overflow: hidden;
+          background: linear-gradient(135deg, #1a1b27 0%, #16161e 100%);
+          border: 1.5px solid #36BCF7;
+          border-radius: 16px;
           display: flex;
           flex-direction: column;
+          align-items: center;
           justify-content: center;
-          padding: 0 40px;
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+          animation: borderGlow 5s infinite ease-in-out;
           box-sizing: border-box;
-          font-family: "Courier New", Courier, monospace;
+          padding: 20px;
         }
-        .scan {
-          position: absolute;
-          top: 0; left: 0; right: 0;
-          height: 2px;
-          background: linear-gradient(90deg, transparent, #00f5d4, #f72585, transparent);
-          animation: scanline 3s linear infinite;
+        h1 {
+          margin: 0;
+          font-size: 32px;
+          font-weight: 800;
+          background: linear-gradient(90deg, #36BCF7, #bb9af7);
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+        }
+        .roles {
+          margin: 8px 0 14px 0;
+          font-size: 14px;
+          color: #a9b1d6;
+          letter-spacing: 0.5px;
+        }
+        .type-wrap {
+          display: inline-block;
         }
         .typewriter {
           display: inline-block;
           overflow: hidden;
           white-space: nowrap;
-          border-right: 3px solid #00f5d4;
-          color: #f8fafc;
-          font-size: 28px;
-          font-weight: bold;
-          width: 0;
-          animation: 
-            typing 2.5s steps(24, end) forwards,
-            blink 0.75s step-end infinite;
-        }
-        .sub {
-          margin-top: 12px;
-          color: #00f5d4;
-          font-size: 15px;
-          letter-spacing: 1px;
+          border-right: 2.5px solid #36BCF7;
+          color: #7dcfff;
+          font-family: "Fira Code", "Courier New", monospace;
+          font-size: 16px;
+          font-weight: 600;
+          animation: typing 7s steps(42, end) infinite, blink 0.75s step-end infinite;
         }
       </style>
-      <div class="box">
-        <div class="scan"></div>
-        <div><span class="typewriter">root@github:~$ ./welcome.sh</span></div>
-        <div class="sub">Building scalable apps &amp; open-source tools</div>
+      <div class="card">
+        <h1>Hi 👋, I'm Fahham Bin Fayyaz</h1>
+        <div class="roles">Student Developer • Web Developer • Bot Developer • AI Enthusiast</div>
+        <div class="type-wrap">
+          <span class="typewriter">Building Websites &amp; AI Bots | JS • Python • Node.js 🚀</span>
+        </div>
       </div>
     </div>
   </foreignObject>
 </svg>
-
