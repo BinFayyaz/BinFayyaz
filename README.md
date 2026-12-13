@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <img src="./assets/about.svg" alt="About Me" width="470" />
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding" width="310" />
+  <img src="./assets/about.svg" alt="About Me" width="480" />
+  <img src="./assets/coding-animation.svg" alt="Coding Animation" width="300" />
 </p>
 
 <p align="center">
