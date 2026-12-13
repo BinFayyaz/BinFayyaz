@@ -1,8 +1,5 @@
-<h1 align="center">Hi 👋, I'm Fahham Bin Fayyaz</h1>
-<h3 align="center">Student Developer | Web Developer | Bot Developer | AI Enthusiast</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Passionate+Student+Developer;Building+Websites+and+Bots;JavaScript+%7C+Python+%7C+Node.js;Always+Learning+Something+New+🚀" />
+  <img src="./header.svg" alt="Hi 👋, I'm Fahham Bin Fayyaz — Student Developer | Web Developer | Bot Developer | AI Enthusiast" width="800" />
 </p>
 
 <img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
@@ -21,17 +18,17 @@
 
 ### Languages
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=for-the-badge\&logo=javascript)
-![Python](https://img.shields.io/badge/-Python-black?style=for-the-badge\&logo=python)
-![HTML5](https://img.shields.io/badge/-HTML5-black?style=for-the-badge\&logo=html5)
-![CSS3](https://img.shields.io/badge/-CSS3-black?style=for-the-badge\&logo=css3)
+![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=for-the-badge&logo=javascript)
+![Python](https://img.shields.io/badge/-Python-black?style=for-the-badge&logo=python)
+![HTML5](https://img.shields.io/badge/-HTML5-black?style=for-the-badge&logo=html5)
+![CSS3](https://img.shields.io/badge/-CSS3-black?style=for-the-badge&logo=css3)
 
 ### Frameworks & Tools
 
-![Node.js](https://img.shields.io/badge/-Node.js-black?style=for-the-badge\&logo=node.js)
-![Git](https://img.shields.io/badge/-Git-black?style=for-the-badge\&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-black?style=for-the-badge\&logo=github)
-![Vercel](https://img.shields.io/badge/-Vercel-black?style=for-the-badge\&logo=vercel)
+![Node.js](https://img.shields.io/badge/-Node.js-black?style=for-the-badge&logo=node.js)
+![Git](https://img.shields.io/badge/-Git-black?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/-GitHub-black?style=for-the-badge&logo=github)
+![Vercel](https://img.shields.io/badge/-Vercel-black?style=for-the-badge&logo=vercel)
 
 ---
 
@@ -122,6 +119,7 @@ A multifunctional WhatsApp bot built using Node.js featuring AI integrations, ga
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=BinFayyaz&theme=tokyo-night" />
 </p> -->
+
 ---
 
 # 📫 Connect With Me
